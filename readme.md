@@ -52,7 +52,7 @@ Everything on the page comes from [docs/controls.js](docs/controls.js): one entr
 
 CIS Controls Platform is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a tool is abandoned or turns commercial the page is corrected first, and then the exercises in the book that need a tool. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a tool is abandoned or turns commercial the page changes, and so does every exercise in the book that needs it. It adds:
 
 - Practical advice on putting the 18 controls in place (chapter 5, Principles of Security Engineering and Risk)
 - Tools for logs, intrusion detection and network monitoring (chapter 19, Security Operations, Threat Intelligence and Incident Response)
@@ -74,7 +74,7 @@ The [About page](https://siteq8.github.io/cis-controls-platform/about/) shows wh
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين يتوقف تطوير أداة أو تصير تجارية تعدل الصفحة أولا، ثم تراجع تمارين الكتاب التي يحتاج القارئ فيها إلى أداة.
+إذا توقف تطوير أداة أو صارت تجارية تغيرت الصفحة، وتغير معها كل تمرين في الكتاب يحتاج إلى تلك الأداة.
 
 - نصائح قصيرة لتطبيق كل ضابط من الضوابط الثمانية عشر (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
 - أدوات السجلات وكشف التسلل ومراقبة الشبكة (الفصل 14، مراقبة الأمن والعمليات الأمنية)
