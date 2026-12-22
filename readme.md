@@ -1,186 +1,92 @@
-# CIS Controls Education Platform
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="CIS Controls Platform">
+  </picture>
+</p>
+<!-- /logo -->
 
-![CIS Controls Platform](https://img.shields.io/badge/CIS-Controls%20v8.1-blue) ![License](https://img.shields.io/badge/license-MIT-green) ![Language](https://img.shields.io/badge/language-EN%20%7C%20AR-orange)
+# CIS Controls Platform
 
-A comprehensive, interactive educational platform for learning and implementing the 18 CIS Critical Security Controls with open-source tools and practical guidance.
+A reference for the 18 CIS Controls of version 8.1, in English and Arabic. For each control it says what is asked, lists the first five safeguards, sets free tools beside them and gives four pieces of advice.
 
-## Features
+Read it at https://siteq8.github.io/cis-controls-platform/
 
-- **Complete CIS Controls Coverage**: All 18 controls with 153 safeguards
-- **Bilingual Support**: Full English and Arabic interfaces
-- **Open Source Tools**: 50+ curated open-source security tools mapped to each control
-- **Implementation Tips**: Practical guidance for real-world implementation
-- **Implementation Groups**: Filter by IG1, IG2, and IG3
-- **Smart Search**: Quick search across all controls
-- **Responsive Design**: Works on desktop, tablet, and mobile
-- **Modern UI**: Clean, professional interface with dark theme
+![The first control, with its safeguards and the group that asks for each](docs/about/shot-en.webp)
 
-## Quick Start
+## What it holds
 
-### Option 1: GitHub Pages (Recommended)
+- The 18 controls, with the text of each in English and an Arabic wording of it.
+- 90 of the 153 safeguards: the first five of every control, each with the first implementation group (IG1, IG2 or IG3) that asks for it.
+- 64 tools to begin with, two to four for each control. They are open source unless the note beside one says otherwise, and the note also says when a project has stopped.
+- Search by a word, a safeguard number or the name of a tool, and a filter by implementation group.
 
-1. Fork this repository
-2. Go to Settings → Pages
-3. Select `main` branch as source
-4. Your site will be live at `https://yourusername.github.io/repository-name`
+It is the place to start when you know the control and want to know what it means and what to try. To record the state of all 153 safeguards use the [CIS Audit Tool](https://siteq8.github.io/CIS-Audit-Tool/), and to put them on a timeline use the [CIS Controls Roadmap Tool](https://siteq8.github.io/cis-controls-tool/).
 
-### Option 2: Local Deployment
+The complete list in Arabic is the [official worksheet of the controls](https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic), which Ali AlEnezi made with the support of CIS.
+
+## Run it locally
 
 ```bash
-# Clone the repository
 git clone https://github.com/SiteQ8/cis-controls-platform.git
-
-# Navigate to directory
 cd cis-controls-platform
-
-# Open index.html in your browser
-open index.html  # macOS
-start index.html # Windows
-xdg-open index.html # Linux
+python3 -m http.server --directory docs 8000
 ```
 
-### Option 3: Web Server
+Then open http://localhost:8000. There is no build step and nothing to install.
 
-```bash
-# Using Python
-python -m http.server 8000
+## Change the content
 
-# Using Node.js
-npx http-server
+Everything on the page comes from [docs/controls.js](docs/controls.js): one entry for each control, with the English and the Arabic of every line side by side. See [CONTRIBUTING.md](CONTRIBUTING.md) for what a new tool needs.
 
-# Then visit: http://localhost:8000
-```
+## Limits
 
-## CIS Controls Covered
+- The Arabic wording of the safeguards is there to help the reader. The reference for the text is what CIS publishes.
+- A tool is listed because it is a reasonable first try, not because it was assessed. Read its licence and test it before you rely on it.
 
-The platform covers all 18 CIS Critical Security Controls:
+<!-- about -->
+## The author and the book
 
-1. **Inventory and Control of Enterprise Assets**
-2. **Inventory and Control of Software Assets**
-3. **Data Protection**
-4. **Secure Configuration of Enterprise Assets and Software**
-5. **Account Management**
-6. **Access Control Management**
-7. **Continuous Vulnerability Management**
-8. **Audit Log Management**
-9. **Email and Web Browser Protections**
-10. **Malware Defenses**
-11. **Data Recovery**
-12. **Network Infrastructure Management**
-13. **Network Monitoring and Defense**
-14. **Security Awareness and Skills Training**
-15. **Service Provider Management**
-16. **Application Software Security**
-17. **Incident Response Management**
-18. **Penetration Testing**
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-## Open Source Tools Featured
+CIS Controls Platform is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-The platform includes carefully selected open-source tools for each control:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a tool is abandoned or turns commercial the page is corrected first, and then the exercises in the book that need a tool. It adds:
 
-- **Asset Management**: Open-AudIT, OCS Inventory, Snipe-IT, Ralph
-- **Vulnerability Scanning**: OpenVAS, Trivy, Vuls
-- **SIEM & Logging**: ELK Stack, Graylog, Wazuh, OSSEC
-- **Network Security**: Suricata, Zeek, Security Onion, Snort
-- **Identity Management**: FreeIPA, Keycloak, OpenLDAP
-- **Backup**: Bacula, Restic, BorgBackup
-- **And 30+ more tools...**
+- Practical advice on putting the 18 controls in place (chapter 5, Principles of Security Engineering and Risk)
+- Tools for logs, intrusion detection and network monitoring (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+- Free tools for a learner’s own laboratory, arranged by control (chapter 21, People, Culture and Workforce)
 
-## Language Support
+The [About page](https://siteq8.github.io/cis-controls-platform/about/) shows where each of these lands in the book.
 
-The platform supports two languages with complete translations:
+<br clear="both">
 
-- **English**: Full interface and content
-- **العربية (Arabic)**: Complete Arabic translation with RTL support
+<div dir="rtl">
 
-Switch languages using the toggle in the header.
+## عن الأداة والكتاب
 
-## Usage Guide
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-### Browsing Controls
+مرجع بالعربية والإنجليزية يشرح ما يطلبه كل ضابط من ضوابط CIS، ويضع أمامه أدوات مجانية تبدأ بها ونصائح للتطبيق.
 
-1. **View All Controls**: Browse the grid of all 18 controls
-2. **Filter by IG**: Click IG1, IG2, or IG3 to filter by implementation group
-3. **Search**: Use the search box to find specific controls
-4. **View Details**: Click any control card to see full details
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 
-### Control Details Modal
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-Each control provides:
+حين يتوقف تطوير أداة أو تصير تجارية تعدل الصفحة أولا، ثم تراجع تمارين الكتاب التي يحتاج القارئ فيها إلى أداة.
 
-- **Description**: Comprehensive explanation of the control
-- **Key Safeguards**: Specific safeguards with IDs
-- **Open Source Tools**: Recommended tools with links
-- **Implementation Tips**: Practical guidance for implementation
+- نصائح قصيرة لتطبيق كل ضابط من الضوابط الثمانية عشر (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
+- أدوات السجلات وكشف التسلل ومراقبة الشبكة (الفصل 14، مراقبة الأمن والعمليات الأمنية)
+- أدوات مجانية يبني بها المتعلم مختبره المنزلي، مرتبة على الضوابط (الفصل 19، المسيرة المهنية في أمن المعلومات)
 
-## Customization
+في [صفحة عن الأداة](https://siteq8.github.io/cis-controls-platform/about/ar/) موضع كل إضافة من فصول الكتاب.
 
-### Changing Colors
+<br clear="both">
 
-Edit the CSS variables in `index.html`:
-
-```css
-:root {
-    --color-bg-primary: #0f172a;
-    --color-accent: #38bdf8;
-    /* Modify other colors as needed */
-}
-```
-
-### Adding Controls or Tools
-
-Edit the `cisControls` object in the JavaScript section to add or modify controls and tools.
-
-## Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. **Report Issues**: Found a bug? Open an issue
-2. **Suggest Tools**: Know a great open-source tool? Submit a PR
-3. **Translations**: Help improve translations
-4. **Documentation**: Enhance guides and documentation
-
-### Contribution Guidelines
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Commit changes: `git commit -m 'Add amazing feature'`
-4. Push to branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
+</div>
+<!-- /about -->
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- **CIS (Center for Internet Security)** for developing the CIS Controls framework
-- **Open Source Community** for the amazing security tools featured
-- All contributors who help improve this platform
-
-## Disclaimer
-
-This platform is for educational purposes. CIS Controls® is a registered trademark of the Center for Internet Security, Inc. This project is not officially affiliated with or endorsed by CIS.
-
-Always verify tool compatibility and security before deployment in production environments.
-
-## Contact
-
-**Developed by**: Ali AlEnezi
-
-**GitHub**: [@SiteQ8](https://github.com/SiteQ8)
-
-**Project Link**: [https://github.com/SiteQ8/cis-controls-platform](https://github.com/SiteQ8/cis-controls-platform)
-
-## Version History
-
-- **v1.0.0** (2026-03-03)
-  - Initial release
-  - All 18 CIS Controls
-  - Bilingual support (EN/AR)
-  - 50+ open-source tools
-  - Responsive design
-
----
-
-**Made in 🇰🇼 for the cybersecurity community**
+The code is under the MIT License, see [LICENSE](LICENSE). The names and texts of the controls are the work of the Center for Internet Security, published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). This project is independent and is not affiliated with CIS or endorsed by it.
