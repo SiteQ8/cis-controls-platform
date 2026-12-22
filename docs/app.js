@@ -86,5 +86,5 @@ document.addEventListener('click', (e) => {
 $('searchInput').addEventListener('input', showList);
 $('langToggle').addEventListener('click', () => { setLanguage(say('en', 'ar')); address(); });
 addEventListener('hashchange', follow);
-setLanguage('en');
+setLanguage(new URLSearchParams(location.search).get('lang') === 'ar' ? 'ar' : 'en');
 follow();
