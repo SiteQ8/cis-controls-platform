@@ -97,6 +97,7 @@ a { color: var(--yellow); text-decoration-thickness: 1px; text-underline-offset:
   .intro { padding-block: 32px 28px; }
   .leaf { padding: 28px 20px; }
   .leaf h2 { font-size: 1.5rem; }
+  .guards li { grid-template-columns: 2.25rem minmax(0, 1fr) auto; gap: 4px 12px; }
   .kit li { grid-template-columns: minmax(0, 1fr); }
   .foot .wrap { grid-template-columns: minmax(0, 1fr); }
 }

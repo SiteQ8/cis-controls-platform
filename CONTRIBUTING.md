@@ -1,6 +1,6 @@
 # Contributing
 
-Three kinds of correction help most: a tool that changed its licence or stopped, a link that broke, and Arabic that could read better.
+Three kinds of correction help most: a tool that changed its license or stopped, a link that broke, and Arabic that could read better.
 
 All the content is in `docs/controls.js`. To add a tool, check that:
 

@@ -19,7 +19,7 @@ Read it at https://siteq8.github.io/cis-controls-platform/
 
 - The 18 controls, with what each one asks for in the words of CIS, and an Arabic wording of it.
 - 90 of the 153 safeguards: the first five of every control, each with the first implementation group (IG1, IG2 or IG3) that asks for it.
-- 64 tools to begin with, two to four for each control. They are open source unless the note beside one says otherwise, and the note also says when a project has stopped. Licences and links were last checked in December 2026.
+- 64 tools to begin with, two to four for each control. They are open source unless the note beside one says otherwise, and the note also says when a project has stopped. Licenses and links were last checked in December 2026.
 - Search by a word, a safeguard number or the name of a tool, and a filter by implementation group.
 
 It is the place to start when you know the control and want to know what it means and what to try. To record the state of all 153 safeguards use the [CIS Audit Tool](https://siteq8.github.io/CIS-Audit-Tool/), and to put them on a timeline use the [CIS Controls Roadmap Tool](https://siteq8.github.io/cis-controls-tool/).
@@ -43,7 +43,7 @@ Everything on the page comes from [docs/controls.js](docs/controls.js): one entr
 ## Limits
 
 - The Arabic wording of the safeguards is there to help the reader. The reference for the text is what CIS publishes.
-- A tool is listed because it is a reasonable first try, not because it was assessed. Read its licence and test it before you rely on it.
+- A tool is listed because it is a reasonable first try, not because it was assessed. Read its license and test it before you rely on it.
 
 <!-- about -->
 ## The author and the book
@@ -78,7 +78,7 @@ The [About page](https://siteq8.github.io/cis-controls-platform/about/) shows wh
 
 - نصائح قصيرة لتطبيق كل ضابط من الضوابط الثمانية عشر (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
 - أدوات السجلات وكشف التسلل ومراقبة الشبكة (الفصل 14، مراقبة الأمن والعمليات الأمنية)
-- أدوات مجانية يبني بها المتعلم مختبره المنزلي، مرتبة على الضوابط (الفصل 19، المسيرة المهنية في أمن المعلومات)
+- أدوات مجانية يبني بها المتعلم مختبره المنزلي، مرتبة بحسب الضوابط (الفصل 19، المسيرة المهنية في أمن المعلومات)
 
 في [صفحة عن الأداة](https://siteq8.github.io/cis-controls-platform/about/ar/) موضع كل إضافة من فصول الكتاب.
 

@@ -16,7 +16,7 @@ function matches(control) {
 function showList() {
   const found = controls.filter(matches);
   $('controlsGrid').innerHTML = found.map((c) => `<li><button type="button" data-id="${c.id}"${c.id === open ? ' aria-current="true"' : ''}><span class="no">${c.id}</span><span>${c[lang].title}</span></button></li>`).join('')
-    || `<li class="none">${say('لا يوجد ضابط بهذه الكلمة في هذه المجموعة.', 'No control in this group has that word.')}</li>`;
+    || `<li class="none">${group ? say('لا يوجد في هذه المجموعة ضابط بهذه الكلمة.', 'No control in this group has that word.') : say('لا يوجد ضابط بهذه الكلمة، فجرب كلمة أقصر.', 'No control has that word. Try a shorter one.')}</li>`;
 }
 
 function showControl() {
@@ -29,7 +29,7 @@ function showControl() {
     <p class="hint">${all ? say('إجراءات الضابط كلها، وأمام كل إجراء أول مجموعة تطلبه', 'All the safeguards of this control, each with the first group that asks for it') : say(`أول خمسة من ${c.total}، وأمام كل إجراء أول مجموعة تطلبه`, `The first five of ${c.total}, each with the first group that asks for it`)}</p>
     <ol class="rows guards">${c.safeguards.map((s) => `<li><span>${s.id}</span><span>${s[lang]}</span><span>IG${s.group}</span></li>`).join('')}</ol>
     <h3>${say('أدوات تبدأ بها', 'Tools to begin with')}</h3>
-    <p class="hint">${say('شيفرتها متاحة للجميع إلا ما ذكر خلاف ذلك أمامه', 'Open source unless the note beside one says otherwise')}</p>
+    <p class="hint">${say('شيفرتها متاحة للجميع ما لم يذكر أمامها خلاف ذلك', 'Open source unless the note beside one says otherwise')}</p>
     <ul class="rows kit">${c.tools.map((t) => `<li><a href="${t.url}" dir="ltr">${t.name}</a><span>${t[lang]}</span></li>`).join('')}</ul>
     <h3>${say('نصائح للتطبيق', 'Advice')}</h3>
     <ul class="advice">${c.tips.map((t) => `<li>${t[lang]}</li>`).join('')}</ul>

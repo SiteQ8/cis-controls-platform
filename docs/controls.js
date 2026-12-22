@@ -20,7 +20,7 @@ const controls = [
     ],
     tips: [
       { en: 'Start with automated discovery to build the first inventory', ar: 'ابدأ بأدوات الاكتشاف التلقائي لتبني جردا أوليا' },
-      { en: 'Feed the DHCP logs into the inventory so that new devices show up at once', ar: 'اربط سجلات DHCP بالجرد لتظهر الأجهزة الجديدة لحظة بلحظة' },
+      { en: 'Feed the DHCP logs into the inventory so that new devices show up at once', ar: 'اربط سجلات DHCP بالجرد لتظهر فيه الأجهزة الجديدة فور اتصالها' },
       { en: 'Schedule regular scans to find unauthorized devices', ar: 'جدول فحصا منتظما يكشف الأجهزة غير المصرح بها' },
       { en: 'Record the owner and the criticality of every asset', ar: 'سجل لكل أصل مالكه ودرجة أهميته' }
     ]
@@ -38,7 +38,7 @@ const controls = [
     ],
     tools: [
       { name: 'OCS Inventory NG', url: 'https://ocsinventory-ng.org/', en: 'Software inventory and deployment', ar: 'جرد البرمجيات وتوزيعها' },
-      { name: 'osquery', url: 'https://osquery.io/', en: 'Questions endpoints in SQL', ar: 'الاستعلام عن حالة الأجهزة بلغة SQL' },
+      { name: 'osquery', url: 'https://osquery.io/', en: 'Queries endpoints with SQL', ar: 'الاستعلام عن حالة الأجهزة بلغة SQL' },
       { name: 'FOG Project', url: 'https://fogproject.org/', en: 'Computer imaging and inventory', ar: 'استنساخ أنظمة الحواسيب وجردها' },
       { name: 'AaronLocker', url: 'https://github.com/microsoft/AaronLocker', en: 'Application allowlisting for Windows', ar: 'قائمة سماح للتطبيقات على Windows' }
     ],
@@ -88,7 +88,7 @@ const controls = [
       { name: 'OpenSCAP', url: 'https://www.open-scap.org/', en: 'Compliance checks and vulnerability assessment', ar: 'فحص الامتثال وتقييم الثغرات' },
       { name: 'Lynis', url: 'https://cisofy.com/lynis/', en: 'Security audit and hardening of Linux and Unix', ar: 'تدقيق أنظمة لينكس ويونكس وتحصينها' },
       { name: 'Ansible', url: 'https://www.ansible.com/', en: 'Automated configuration', ar: 'أتمتة تهيئة الأنظمة' },
-      { name: 'Chef InSpec', url: 'https://www.chef.io/products/chef-inspec', en: 'Compliance tests written as code, the packages need a licence key since version 6', ar: 'اختبارات امتثال تكتب كما تكتب الشيفرة، وحزمه الجاهزة تحتاج إلى مفتاح ترخيص منذ الإصدار السادس' }
+      { name: 'Chef InSpec', url: 'https://www.chef.io/products/chef-inspec', en: 'Compliance tests written as code, with packages that need a license key since version 6', ar: 'اختبارات امتثال تكتب كما تكتب الشيفرة، وحزمه الجاهزة تحتاج إلى مفتاح ترخيص منذ الإصدار السادس' }
     ],
     tips: [
       { en: 'Take the CIS Benchmarks as your baseline', ar: 'اتخذ معايير CIS للتهيئة الآمنة أساسا لإعداداتك' },
@@ -165,8 +165,8 @@ const controls = [
     tips: [
       { en: 'Schedule automated vulnerability scans', ar: 'جدول فحص الثغرات آليا وبانتظام' },
       { en: 'Rank vulnerabilities by risk and ease of exploitation', ar: 'رتب الثغرات حسب خطرها وسهولة استغلالها' },
-      { en: 'Automate patches where you can', ar: 'ثبت التحديثات الأمنية آليا حيث أمكن' },
-      { en: 'Measure how fast vulnerabilities are fixed', ar: 'تابع مؤشرات معالجة الثغرات' }
+      { en: 'Automate patching where you can', ar: 'ثبت التحديثات الأمنية آليا حيث أمكن' },
+      { en: 'Measure how fast vulnerabilities are fixed', ar: 'قس المدة التي تستغرقها معالجة الثغرات' }
     ]
   },
   {
@@ -182,7 +182,7 @@ const controls = [
     ],
     tools: [
       { name: 'Elastic Stack', url: 'https://www.elastic.co/elastic-stack', en: 'Collects, searches and displays logs', ar: 'جمع السجلات والبحث فيها وعرضها' },
-      { name: 'Graylog', url: 'https://graylog.org/', en: 'Log management, under a licence that limits offering it as a service (SSPL)', ar: 'إدارة السجلات، ورخصته (SSPL) تقيد تقديمه خدمة للغير' },
+      { name: 'Graylog', url: 'https://graylog.org/', en: 'Log management, under a license that limits offering it as a service (SSPL)', ar: 'إدارة السجلات، ورخصته (SSPL) تقيد تقديمه خدمة للغير' },
       { name: 'Wazuh', url: 'https://wazuh.com/', en: 'Security monitoring and event management', ar: 'المراقبة الأمنية وإدارة الأحداث' },
       { name: 'OSSEC', url: 'https://www.ossec.net/', en: 'Intrusion detection on the host', ar: 'كشف التسلل على الجهاز' }
     ],
@@ -232,7 +232,7 @@ const controls = [
       { name: 'ClamAV', url: 'https://www.clamav.net/', en: 'Antivirus engine', ar: 'محرك لمكافحة الفيروسات' },
       { name: 'Wazuh', url: 'https://wazuh.com/', en: 'Endpoint monitoring and malware detection', ar: 'مراقبة الأجهزة وكشف البرمجيات الخبيثة' },
       { name: 'YARA', url: 'https://virustotal.github.io/yara/', en: 'Rules that identify and classify malware, continued in YARA-X', ar: 'قواعد للتعرف على البرمجيات الخبيثة وتصنيفها، ويستمر تطويرها في YARA-X' },
-      { name: 'osquery', url: 'https://osquery.io/', en: 'Endpoint visibility for threat hunting', ar: 'الاستعلام عن الأجهزة في صيد التهديدات' }
+      { name: 'osquery', url: 'https://osquery.io/', en: 'Queries endpoints when hunting for threats', ar: 'الاستعلام عن الأجهزة في صيد التهديدات' }
     ],
     tips: [
       { en: 'Install anti-malware on every endpoint and server', ar: 'ثبت مكافحة البرمجيات الخبيثة على الأجهزة والخوادم كلها' },
@@ -286,7 +286,7 @@ const controls = [
       { en: 'Document the network architecture and keep the diagrams current', ar: 'وثق معمارية الشبكة وحدث مخططاتها' },
       { en: 'Divide the network into security zones', ar: 'قسم الشبكة إلى نطاقات أمنية' },
       { en: 'Manage network devices over secure protocols', ar: 'أدر أجهزة الشبكة ببروتوكولات آمنة' },
-      { en: 'Control what may join the network (NAC)', ar: 'تحكم في ما يتصل بالشبكة (NAC)' }
+      { en: 'Control what may join the network (NAC)', ar: 'تحكم فيما يتصل بالشبكة (NAC)' }
     ]
   },
   {
@@ -303,7 +303,7 @@ const controls = [
     tools: [
       { name: 'Suricata', url: 'https://suricata.io/', en: 'Network intrusion detection and prevention', ar: 'كشف التسلل على الشبكة ومنعه' },
       { name: 'Zeek', url: 'https://zeek.org/', en: 'Network traffic analysis', ar: 'تحليل حركة الشبكة' },
-      { name: 'Security Onion', url: 'https://securityonionsolutions.com/', en: 'Network monitoring platform, under a licence that limits offering it as a service (Elastic 2.0)', ar: 'منصة لمراقبة الشبكة، ورخصتها (Elastic 2.0) تقيد تقديمها خدمة للغير' },
+      { name: 'Security Onion', url: 'https://securityonionsolutions.com/', en: 'Network monitoring platform, under a license that limits offering it as a service (Elastic 2.0)', ar: 'منصة لمراقبة الشبكة، ورخصتها (Elastic 2.0) تقيد تقديمها خدمة للغير' },
       { name: 'Snort', url: 'https://www.snort.org/', en: 'Network intrusion detection', ar: 'كشف التسلل على الشبكة' }
     ],
     tips: [
@@ -332,7 +332,7 @@ const controls = [
     tips: [
       { en: 'Run phishing simulations regularly', ar: 'أجر حملات محاكاة للتصيد بانتظام' },
       { en: 'Train each group on what its work needs', ar: 'درب كل فئة على ما يخص عملها' },
-      { en: 'Follow who completed the training and what it changed', ar: 'تابع إتمام التدريب وأثره' },
+      { en: 'Track who completed the training and what it changed', ar: 'تابع إتمام التدريب وأثره' },
       { en: 'Update the material as threats change', ar: 'حدث مادة التدريب كلما تغيرت التهديدات' }
     ]
   },
@@ -370,15 +370,15 @@ const controls = [
       { id: '16.5', group: 2, en: 'Use Up-to-Date and Trusted Third-Party Software Components', ar: 'استخدام مكونات خارجية محدثة وموثوقة' }
     ],
     tools: [
-      { name: 'SonarQube', url: 'https://www.sonarsource.com/open-source-editions/', en: 'Code quality and security analysis, with analyzers under a restricted licence', ar: 'تحليل جودة الشيفرة وأمنها، وأدوات التحليل فيه برخصة مقيدة' },
+      { name: 'SonarQube', url: 'https://www.sonarsource.com/open-source-editions/', en: 'Code quality and security analysis, with analyzers under a restricted license', ar: 'تحليل جودة الشيفرة وأمنها، وأدوات التحليل فيه برخصة مقيدة' },
       { name: 'ZAP', url: 'https://www.zaproxy.org/', en: 'Web application scanner', ar: 'فحص تطبيقات الويب' },
       { name: 'Dependency-Check', url: 'https://owasp.org/projects/dependency-check', en: 'Known vulnerabilities in the libraries you use', ar: 'الثغرات المعروفة في المكتبات المستخدمة' },
       { name: 'Bandit', url: 'https://github.com/PyCQA/bandit', en: 'Security checks for Python code', ar: 'فحص أمن شيفرة بايثون' }
     ],
     tips: [
       { en: 'Put security tests in the build and release pipeline (CI/CD)', ar: 'أدخل اختبار الأمن في مسار البناء والنشر (CI/CD)' },
-      { en: 'Analyze the code at rest and while it runs', ar: 'حلل الشيفرة وهي ساكنة ثم وهي تعمل' },
-      { en: 'Follow the vulnerabilities of third-party components', ar: 'تابع ثغرات المكونات الخارجية' },
+      { en: 'Analyze the code before it runs and while it runs', ar: 'حلل الشيفرة قبل تشغيلها وأثناء عملها' },
+      { en: 'Track vulnerabilities in third-party components', ar: 'تابع ثغرات المكونات الخارجية' },
       { en: 'Adopt secure coding standards', ar: 'اعتمد معايير للكتابة الآمنة للشيفرة' }
     ]
   },
@@ -402,7 +402,7 @@ const controls = [
     tips: [
       { en: 'Write an incident response plan', ar: 'ضع خطة للاستجابة للحوادث ووثقها' },
       { en: 'Name the roles of the response team', ar: 'حدد أدوار فريق الاستجابة' },
-      { en: 'Hold tabletop exercises regularly', ar: 'أجر تمارين الطاولة بانتظام' },
+      { en: 'Hold tabletop exercises regularly', ar: 'أجر تمارين محاكاة على الطاولة بانتظام' },
       { en: 'Bring threat intelligence into the response', ar: 'أدخل استخبارات التهديدات في إجراءات الاستجابة' }
     ]
   },
@@ -425,7 +425,7 @@ const controls = [
     ],
     tips: [
       { en: 'Schedule penetration tests', ar: 'جدول اختبارات اختراق منتظمة' },
-      { en: 'Test what is exposed outside and what lies inside', ar: 'اختبر ما يظهر من الخارج وما في الداخل' },
+      { en: 'Test what is exposed to the internet and what lies inside', ar: 'اختبر ما يظهر من الخارج وما في الداخل' },
       { en: 'Fix the findings in order of risk', ar: 'عالج النتائج حسب خطورتها' },
       { en: 'Verify that the security controls work', ar: 'تحقق من فعالية الضوابط الأمنية' }
     ]
