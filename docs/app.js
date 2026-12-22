@@ -50,15 +50,30 @@ function setLanguage(next) {
   showControl();
 }
 
+// The control is below the list on a phone, and off the screen after reading to the end
+function bring() {
+  const top = $('leaf').getBoundingClientRect().top;
+  if (top < 0 || top > innerHeight / 2) $('leaf').scrollIntoView();
+}
+
+// Every control has an address that can be sent to a colleague: #8 opens control 8, and #ar/8 opens it in Arabic
+const address = () => history.replaceState(null, '', `#${say('ar/', '')}${open}`);
+function follow() {
+  const [, arabic, id] = location.hash.match(/^#(ar\/)?(\d+)$/) || [];
+  if (!controls[id - 1]) return;
+  open = Number(id);
+  setLanguage(arabic ? 'ar' : 'en');
+  bring();
+}
+
 document.addEventListener('click', (e) => {
   const control = e.target.closest('[data-id]');
   if (control) {
     open = Number(control.dataset.id);
     showList();
     showControl();
-    // below the list on a phone, and off the screen after reading to the end
-    const top = $('leaf').getBoundingClientRect().top;
-    if (top < 0 || top > innerHeight / 2) $('leaf').scrollIntoView();
+    bring();
+    address();
     return;
   }
   const filter = e.target.closest('[data-filter]');
@@ -69,5 +84,7 @@ document.addEventListener('click', (e) => {
   }
 });
 $('searchInput').addEventListener('input', showList);
-$('langToggle').addEventListener('click', () => setLanguage(say('en', 'ar')));
+$('langToggle').addEventListener('click', () => { setLanguage(say('en', 'ar')); address(); });
+addEventListener('hashchange', follow);
 setLanguage('en');
+follow();

@@ -21,6 +21,7 @@ Read it at https://siteq8.github.io/cis-controls-platform/
 - 90 of the 153 safeguards: the first five of every control, each with the first implementation group (IG1, IG2 or IG3) that asks for it.
 - 64 tools to begin with, two to four for each control. They are open source unless the note beside one says otherwise, and the note also says when a project has stopped. Licenses and links were last checked in December 2026.
 - Search by a word, a safeguard number or the name of a tool, and a filter by implementation group.
+- An address for every control that you can send to a colleague: `#8` at the end of the link opens control 8, and `#ar/8` opens it in Arabic.
 
 It is the place to start when you know the control and want to know what it means and what to try. To record the state of all 153 safeguards use the [CIS Audit Tool](https://siteq8.github.io/CIS-Audit-Tool/), and to put them on a timeline use the [CIS Controls Roadmap Tool](https://siteq8.github.io/cis-controls-tool/).
 
