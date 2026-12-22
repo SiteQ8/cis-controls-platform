@@ -17,9 +17,9 @@ Read it at https://siteq8.github.io/cis-controls-platform/
 
 ## What it holds
 
-- The 18 controls, with the text of each in English and an Arabic wording of it.
+- The 18 controls, with what each one asks for in the words of CIS, and an Arabic wording of it.
 - 90 of the 153 safeguards: the first five of every control, each with the first implementation group (IG1, IG2 or IG3) that asks for it.
-- 64 tools to begin with, two to four for each control. They are open source unless the note beside one says otherwise, and the note also says when a project has stopped.
+- 64 tools to begin with, two to four for each control. They are open source unless the note beside one says otherwise, and the note also says when a project has stopped. Licences and links were last checked in December 2026.
 - Search by a word, a safeguard number or the name of a tool, and a filter by implementation group.
 
 It is the place to start when you know the control and want to know what it means and what to try. To record the state of all 153 safeguards use the [CIS Audit Tool](https://siteq8.github.io/CIS-Audit-Tool/), and to put them on a timeline use the [CIS Controls Roadmap Tool](https://siteq8.github.io/cis-controls-tool/).

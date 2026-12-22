@@ -3,8 +3,8 @@
 const controls = [
   {
     id: 1, total: 5, from: 1,
-    en: { title: 'Inventory and Control of Enterprise Assets', text: 'Actively manage all enterprise assets connected to the infrastructure physically, virtually, remotely, and those within cloud environments, to know what they are and to continuously validate that only authorized devices are accessing the network.' },
-    ar: { title: 'جرد أصول المؤسسة ومراقبتها', text: 'تدير المؤسسة كل الأصول المتصلة ببنيتها التحتية، مادية كانت أو افتراضية أو بعيدة أو سحابية، فتعرفها وتتحقق باستمرار من أن الأجهزة المصرح بها وحدها تصل إلى الشبكة.' },
+    en: { title: 'Inventory and Control of Enterprise Assets', text: 'Actively manage (inventory, track, and correct) all enterprise assets (end-user devices, including portable and mobile; network devices; non-computing/IoT devices; and servers) connected to the infrastructure physically, virtually, remotely, and those within cloud environments, to accurately know the totality of assets that need to be monitored and protected within the enterprise.' },
+    ar: { title: 'جرد أصول المؤسسة ومراقبتها', text: 'تدير المؤسسة كل أصولها بالجرد والتتبع والتصحيح، من أجهزة المستخدمين وأجهزة الشبكة وإنترنت الأشياء إلى الخوادم، سواء اتصلت ببنيتها التحتية ماديا أو افتراضيا أو عن بعد أو كانت في السحابة، لتعرف بدقة ما عليها أن تراقبه وتحميه.' },
     safeguards: [
       { id: '1.1', group: 1, en: 'Establish and Maintain Detailed Enterprise Asset Inventory', ar: 'إعداد جرد مفصل لأصول المؤسسة وتحديثه' },
       { id: '1.2', group: 1, en: 'Address Unauthorized Assets', ar: 'معالجة الأصول غير المصرح بها' },
@@ -27,8 +27,8 @@ const controls = [
   },
   {
     id: 2, total: 7, from: 1,
-    en: { title: 'Inventory and Control of Software Assets', text: 'Actively manage all software on the network so that only authorized software is installed and can execute, and that unauthorized and unmanaged software is found and prevented from installation or execution.' },
-    ar: { title: 'جرد الأصول البرمجية ومراقبتها', text: 'تدير المؤسسة كل البرمجيات على الشبكة، فلا يثبت ولا يعمل منها إلا المصرح به، ويكتشف غيره ويمنع تثبيته وتشغيله.' },
+    en: { title: 'Inventory and Control of Software Assets', text: 'Actively manage (inventory, track, and correct) all software (operating systems and applications) on the network so that only authorized software is installed and can execute, and that unauthorized and unmanaged software is found and prevented from installation or execution.' },
+    ar: { title: 'جرد الأصول البرمجية ومراقبتها', text: 'تدير المؤسسة كل البرمجيات بالجرد والتتبع والتصحيح، من أنظمة التشغيل إلى التطبيقات، فلا يثبت ولا يعمل منها إلا المصرح به، ويكتشف غيره ويمنع تثبيته وتشغيله.' },
     safeguards: [
       { id: '2.1', group: 1, en: 'Establish and Maintain a Software Inventory', ar: 'إعداد جرد للبرمجيات وتحديثه' },
       { id: '2.2', group: 1, en: 'Ensure Authorized Software is Currently Supported', ar: 'التأكد من أن البرمجيات المصرح بها ما زالت مدعومة' },
@@ -61,9 +61,9 @@ const controls = [
       { id: '3.5', group: 1, en: 'Securely Dispose of Data', ar: 'التخلص من البيانات بطريقة آمنة' }
     ],
     tools: [
-      { name: 'VeraCrypt', url: 'https://www.veracrypt.fr/', en: 'Disk encryption', ar: 'تشفير الأقراص' },
+      { name: 'VeraCrypt', url: 'https://veracrypt.io/en/Home.html', en: 'Disk encryption', ar: 'تشفير الأقراص' },
       { name: 'Cryptomator', url: 'https://cryptomator.org/', en: 'Encryption of files kept in the cloud', ar: 'تشفير الملفات المحفوظة في السحابة' },
-      { name: 'OpenDLP', url: 'https://code.google.com/archive/p/opendlp/', en: 'Finds sensitive data on machines, no longer developed', ar: 'البحث عن البيانات الحساسة على الأجهزة، وقد توقف تطويره' },
+      { name: 'OpenDLP', url: 'https://github.com/ezarko/opendlp', en: 'Finds sensitive data on machines, last released in 2012', ar: 'البحث عن البيانات الحساسة على الأجهزة، وآخر إصدار منه عام 2012' },
       { name: 'BleachBit', url: 'https://www.bleachbit.org/', en: 'Secure deletion of files', ar: 'حذف الملفات حذفا آمنا' }
     ],
     tips: [
@@ -75,8 +75,8 @@ const controls = [
   },
   {
     id: 4, total: 12, from: 1,
-    en: { title: 'Secure Configuration of Enterprise Assets and Software', text: 'Establish and maintain the secure configuration of enterprise assets and software.' },
-    ar: { title: 'التهيئة الآمنة للأصول والبرمجيات', text: 'تضع المؤسسة تهيئة آمنة لأصولها وبرمجياتها وتحافظ عليها.' },
+    en: { title: 'Secure Configuration of Enterprise Assets and Software', text: 'Establish and maintain the secure configuration of enterprise assets (end-user devices, including portable and mobile; network devices; non-computing/IoT devices; and servers) and software (operating systems and applications).' },
+    ar: { title: 'التهيئة الآمنة للأصول والبرمجيات', text: 'تضع المؤسسة تهيئة آمنة لأصولها وبرمجياتها وتحافظ عليها، من أجهزة المستخدمين وأجهزة الشبكة وإنترنت الأشياء والخوادم إلى أنظمة التشغيل والتطبيقات.' },
     safeguards: [
       { id: '4.1', group: 1, en: 'Establish and Maintain a Secure Configuration Process', ar: 'وضع إجراء للتهيئة الآمنة وتحديثه' },
       { id: '4.2', group: 1, en: 'Establish and Maintain a Secure Configuration Process for Network Infrastructure', ar: 'وضع إجراء للتهيئة الآمنة لأجهزة الشبكة وتحديثه' },
@@ -88,7 +88,7 @@ const controls = [
       { name: 'OpenSCAP', url: 'https://www.open-scap.org/', en: 'Compliance checks and vulnerability assessment', ar: 'فحص الامتثال وتقييم الثغرات' },
       { name: 'Lynis', url: 'https://cisofy.com/lynis/', en: 'Security audit and hardening of Linux and Unix', ar: 'تدقيق أنظمة لينكس ويونكس وتحصينها' },
       { name: 'Ansible', url: 'https://www.ansible.com/', en: 'Automated configuration', ar: 'أتمتة تهيئة الأنظمة' },
-      { name: 'Chef InSpec', url: 'https://www.chef.io/products/chef-inspec', en: 'Compliance tests written as code', ar: 'اختبارات امتثال تكتب كما تكتب الشيفرة' }
+      { name: 'Chef InSpec', url: 'https://www.chef.io/products/chef-inspec', en: 'Compliance tests written as code, the packages need a licence key since version 6', ar: 'اختبارات امتثال تكتب كما تكتب الشيفرة، وحزمه الجاهزة تحتاج إلى مفتاح ترخيص منذ الإصدار السادس' }
     ],
     tips: [
       { en: 'Take the CIS Benchmarks as your baseline', ar: 'اتخذ معايير CIS للتهيئة الآمنة أساسا لإعداداتك' },
@@ -99,8 +99,8 @@ const controls = [
   },
   {
     id: 5, total: 6, from: 1,
-    en: { title: 'Account Management', text: 'Use processes and tools to assign and manage authorization to credentials for user accounts, including administrator accounts, as well as service accounts.' },
-    ar: { title: 'إدارة الحسابات', text: 'تمنح المؤسسة صلاحيات الحسابات وتديرها بإجراءات وأدوات محددة، ومنها حسابات مديري الأنظمة وحسابات الخدمات.' },
+    en: { title: 'Account Management', text: 'Use processes and tools to assign and manage authorization to credentials for user accounts, including administrator accounts, as well as service accounts, to enterprise assets and software.' },
+    ar: { title: 'إدارة الحسابات', text: 'تمنح المؤسسة صلاحيات الحسابات على أصولها وبرمجياتها وتديرها بإجراءات وأدوات محددة، ومنها حسابات مديري الأنظمة وحسابات الخدمات.' },
     safeguards: [
       { id: '5.1', group: 1, en: 'Establish and Maintain an Inventory of Accounts', ar: 'إعداد جرد للحسابات وتحديثه' },
       { id: '5.2', group: 1, en: 'Use Unique Passwords', ar: 'استخدام كلمة مرور مختلفة لكل حساب' },
@@ -124,7 +124,7 @@ const controls = [
   {
     id: 6, total: 8, from: 1,
     en: { title: 'Access Control Management', text: 'Use processes and tools to create, assign, manage, and revoke access credentials and privileges for user, administrator, and service accounts for enterprise assets and software.' },
-    ar: { title: 'إدارة التحكم في الوصول', text: 'تنشئ المؤسسة بيانات الدخول والصلاحيات وتمنحها وتديرها وتلغيها لحسابات المستخدمين ومديري الأنظمة والخدمات.' },
+    ar: { title: 'إدارة التحكم في الوصول', text: 'تنشئ المؤسسة بيانات الدخول والصلاحيات على أصولها وبرمجياتها وتمنحها وتديرها وتلغيها لحسابات المستخدمين ومديري الأنظمة والخدمات.' },
     safeguards: [
       { id: '6.1', group: 1, en: 'Establish an Access Granting Process', ar: 'وضع إجراء لمنح الصلاحيات' },
       { id: '6.2', group: 1, en: 'Establish an Access Revoking Process', ar: 'وضع إجراء لإلغاء الصلاحيات' },
@@ -147,8 +147,8 @@ const controls = [
   },
   {
     id: 7, total: 7, from: 1,
-    en: { title: 'Continuous Vulnerability Management', text: 'Develop a plan to continuously assess and track vulnerabilities on all enterprise assets within the enterprise\'s infrastructure.' },
-    ar: { title: 'الإدارة المستمرة للثغرات', text: 'تضع المؤسسة خطة لتقييم الثغرات ومتابعتها باستمرار في كل أصول بنيتها التحتية.' },
+    en: { title: 'Continuous Vulnerability Management', text: 'Develop a plan to continuously assess and track vulnerabilities on all enterprise assets within the enterprise\'s infrastructure, in order to remediate, and minimize, the window of opportunity for attackers.' },
+    ar: { title: 'الإدارة المستمرة للثغرات', text: 'تضع المؤسسة خطة لتقييم الثغرات ومتابعتها باستمرار في كل أصولها، لتعالجها وتقصر الوقت المتاح للمهاجم.' },
     safeguards: [
       { id: '7.1', group: 1, en: 'Establish and Maintain a Vulnerability Management Process', ar: 'وضع إجراء لإدارة الثغرات وتحديثه' },
       { id: '7.2', group: 1, en: 'Establish and Maintain a Remediation Process', ar: 'وضع إجراء لمعالجة الثغرات وتحديثه' },
@@ -158,7 +158,7 @@ const controls = [
     ],
     tools: [
       { name: 'OpenVAS', url: 'https://www.openvas.org/', en: 'Vulnerability scanner', ar: 'ماسح ثغرات' },
-      { name: 'Nessus Essentials', url: 'https://www.tenable.com/products/nessus/nessus-essentials', en: 'Vulnerability scanner, free to use but not open source', ar: 'ماسح ثغرات مجاني، وشيفرته غير متاحة' },
+      { name: 'Nessus Essentials', url: 'https://www.tenable.com/products/nessus/nessus-essentials', en: 'Vulnerability scanner, free for five addresses and non-commercial use, not open source', ar: 'ماسح ثغرات، مجاني لخمسة عناوين في غير العمل التجاري، وشيفرته غير متاحة' },
       { name: 'Trivy', url: 'https://github.com/aquasecurity/trivy', en: 'Scans containers and their packages', ar: 'فحص الحاويات وحزمها' },
       { name: 'Vuls', url: 'https://vuls.io/', en: 'Agentless vulnerability scanner', ar: 'فحص الثغرات بلا برنامج يثبت على الخوادم' }
     ],
@@ -182,7 +182,7 @@ const controls = [
     ],
     tools: [
       { name: 'Elastic Stack', url: 'https://www.elastic.co/elastic-stack', en: 'Collects, searches and displays logs', ar: 'جمع السجلات والبحث فيها وعرضها' },
-      { name: 'Graylog', url: 'https://www.graylog.org/', en: 'Log management', ar: 'إدارة السجلات' },
+      { name: 'Graylog', url: 'https://graylog.org/', en: 'Log management, under a licence that limits offering it as a service (SSPL)', ar: 'إدارة السجلات، ورخصته (SSPL) تقيد تقديمه خدمة للغير' },
       { name: 'Wazuh', url: 'https://wazuh.com/', en: 'Security monitoring and event management', ar: 'المراقبة الأمنية وإدارة الأحداث' },
       { name: 'OSSEC', url: 'https://www.ossec.net/', en: 'Intrusion detection on the host', ar: 'كشف التسلل على الجهاز' }
     ],
@@ -195,8 +195,8 @@ const controls = [
   },
   {
     id: 9, total: 7, from: 1,
-    en: { title: 'Email and Web Browser Protections', text: 'Improve protections and detections of threats from email and web vectors, as these are opportunities for attackers to manipulate human behavior.' },
-    ar: { title: 'حماية البريد الإلكتروني ومتصفح الويب', text: 'تحسن المؤسسة الحماية من تهديدات البريد والويب وكشفها، لأنهما باب المهاجم إلى التأثير في سلوك الناس.' },
+    en: { title: 'Email and Web Browser Protections', text: 'Improve protections and detections of threats from email and web vectors, as these are opportunities for attackers to manipulate human behavior through direct engagement.' },
+    ar: { title: 'حماية البريد الإلكتروني ومتصفح الويب', text: 'تحسن المؤسسة الحماية من تهديدات البريد والويب وكشفها، لأن المهاجم يخاطب الناس منهما مباشرة ويؤثر في سلوكهم.' },
     safeguards: [
       { id: '9.1', group: 1, en: 'Ensure Use of Only Fully Supported Browsers and Email Clients', ar: 'قصر الاستخدام على المتصفحات وبرامج البريد المدعومة' },
       { id: '9.2', group: 1, en: 'Use DNS Filtering Services', ar: 'استخدام خدمات ترشيح أسماء النطاقات (DNS)' },
@@ -206,7 +206,7 @@ const controls = [
     ],
     tools: [
       { name: 'Pi-hole', url: 'https://pi-hole.net/', en: 'Blocks advertising and malicious domains for a whole network', ar: 'حجب الإعلانات والنطاقات الضارة عن الشبكة كلها' },
-      { name: 'MailScanner', url: 'https://www.mailscanner.info/', en: 'Email security gateway', ar: 'بوابة لحماية البريد' },
+      { name: 'MailScanner', url: 'https://mailscanner.info/', en: 'Email security gateway', ar: 'بوابة لحماية البريد' },
       { name: 'ClamAV', url: 'https://www.clamav.net/', en: 'Antivirus engine for mail gateways', ar: 'محرك لمكافحة الفيروسات في بوابات البريد' },
       { name: 'Rspamd', url: 'https://rspamd.com/', en: 'Spam filtering', ar: 'ترشيح البريد المزعج' }
     ],
@@ -231,7 +231,7 @@ const controls = [
     tools: [
       { name: 'ClamAV', url: 'https://www.clamav.net/', en: 'Antivirus engine', ar: 'محرك لمكافحة الفيروسات' },
       { name: 'Wazuh', url: 'https://wazuh.com/', en: 'Endpoint monitoring and malware detection', ar: 'مراقبة الأجهزة وكشف البرمجيات الخبيثة' },
-      { name: 'YARA', url: 'https://virustotal.github.io/yara/', en: 'Rules that identify and classify malware', ar: 'قواعد للتعرف على البرمجيات الخبيثة وتصنيفها' },
+      { name: 'YARA', url: 'https://virustotal.github.io/yara/', en: 'Rules that identify and classify malware, continued in YARA-X', ar: 'قواعد للتعرف على البرمجيات الخبيثة وتصنيفها، ويستمر تطويرها في YARA-X' },
       { name: 'osquery', url: 'https://osquery.io/', en: 'Endpoint visibility for threat hunting', ar: 'الاستعلام عن الأجهزة في صيد التهديدات' }
     ],
     tips: [
@@ -267,8 +267,8 @@ const controls = [
   },
   {
     id: 12, total: 8, from: 1,
-    en: { title: 'Network Infrastructure Management', text: 'Establish, implement, and actively manage the security configuration of network infrastructure using rigorous configuration management and change control processes.' },
-    ar: { title: 'إدارة البنية التحتية للشبكة', text: 'تضبط المؤسسة أمن أجهزة الشبكة وتديره بإجراءات دقيقة لإدارة التهيئة والتغيير.' },
+    en: { title: 'Network Infrastructure Management', text: 'Establish, implement, and actively manage (track, report, correct) network devices, in order to prevent attackers from exploiting vulnerable network services and access points.' },
+    ar: { title: 'إدارة البنية التحتية للشبكة', text: 'تدير المؤسسة أجهزة الشبكة بالتتبع والإبلاغ والتصحيح، لتمنع المهاجم من استغلال الضعيف من خدمات الشبكة ونقاط الوصول.' },
     safeguards: [
       { id: '12.1', group: 1, en: 'Ensure Network Infrastructure is Up-to-Date', ar: 'إبقاء أجهزة الشبكة محدثة' },
       { id: '12.2', group: 2, en: 'Establish and Maintain a Secure Network Architecture', ar: 'وضع معمارية آمنة للشبكة والمحافظة عليها' },
@@ -280,7 +280,7 @@ const controls = [
       { name: 'pfSense', url: 'https://www.pfsense.org/', en: 'Firewall and router', ar: 'جدار حماية وموجه' },
       { name: 'OpenWrt', url: 'https://openwrt.org/', en: 'Linux system for routers', ar: 'نظام لينكس لأجهزة التوجيه' },
       { name: 'Nmap', url: 'https://nmap.org/', en: 'Network discovery and security auditing', ar: 'اكتشاف الشبكة وتدقيق أمنها' },
-      { name: 'NetBox', url: 'https://netbox.dev/', en: 'Records addresses, devices and racks', ar: 'سجل لعناوين الشبكة وأجهزتها' }
+      { name: 'NetBox', url: 'https://github.com/netbox-community/netbox', en: 'Records addresses, devices and racks', ar: 'سجل لعناوين الشبكة وأجهزتها' }
     ],
     tips: [
       { en: 'Document the network architecture and keep the diagrams current', ar: 'وثق معمارية الشبكة وحدث مخططاتها' },
@@ -291,8 +291,8 @@ const controls = [
   },
   {
     id: 13, total: 11, from: 2,
-    en: { title: 'Network Monitoring and Defense', text: 'Operate processes and tooling to establish and maintain comprehensive network monitoring and defense against security threats.' },
-    ar: { title: 'مراقبة الشبكة والدفاع عنها', text: 'تشغل المؤسسة إجراءات وأدوات لمراقبة الشبكة كلها والدفاع عنها من التهديدات.' },
+    en: { title: 'Network Monitoring and Defense', text: 'Operate processes and tooling to establish and maintain comprehensive network monitoring and defense against security threats across the enterprise\'s network infrastructure and user base.' },
+    ar: { title: 'مراقبة الشبكة والدفاع عنها', text: 'تشغل المؤسسة إجراءات وأدوات لمراقبة الشبكة والدفاع عنها من التهديدات، في بنيتها التحتية ولدى مستخدميها.' },
     safeguards: [
       { id: '13.1', group: 2, en: 'Centralize Security Event Alerting', ar: 'جمع تنبيهات الأحداث الأمنية في مكان واحد' },
       { id: '13.2', group: 2, en: 'Deploy a Host-Based Intrusion Detection Solution', ar: 'استخدام نظام لكشف التسلل على الأجهزة' },
@@ -303,7 +303,7 @@ const controls = [
     tools: [
       { name: 'Suricata', url: 'https://suricata.io/', en: 'Network intrusion detection and prevention', ar: 'كشف التسلل على الشبكة ومنعه' },
       { name: 'Zeek', url: 'https://zeek.org/', en: 'Network traffic analysis', ar: 'تحليل حركة الشبكة' },
-      { name: 'Security Onion', url: 'https://securityonionsolutions.com/', en: 'Network monitoring platform', ar: 'منصة لمراقبة الشبكة' },
+      { name: 'Security Onion', url: 'https://securityonionsolutions.com/', en: 'Network monitoring platform, under a licence that limits offering it as a service (Elastic 2.0)', ar: 'منصة لمراقبة الشبكة، ورخصتها (Elastic 2.0) تقيد تقديمها خدمة للغير' },
       { name: 'Snort', url: 'https://www.snort.org/', en: 'Network intrusion detection', ar: 'كشف التسلل على الشبكة' }
     ],
     tips: [
@@ -315,8 +315,8 @@ const controls = [
   },
   {
     id: 14, total: 9, from: 1,
-    en: { title: 'Security Awareness and Skills Training', text: 'Establish and maintain a security awareness program to influence behavior among the workforce.' },
-    ar: { title: 'التوعية الأمنية والتدريب على المهارات', text: 'تضع المؤسسة برنامجا مستمرا للتوعية الأمنية يؤثر في سلوك العاملين.' },
+    en: { title: 'Security Awareness and Skills Training', text: 'Establish and maintain a security awareness program to influence behavior among the workforce to be security conscious and properly skilled to reduce cybersecurity risks to the enterprise.' },
+    ar: { title: 'التوعية الأمنية والتدريب على المهارات', text: 'تضع المؤسسة برنامجا للتوعية الأمنية يؤثر في سلوك العاملين ويكسبهم المهارات، فتقل المخاطر السيبرانية عليها.' },
     safeguards: [
       { id: '14.1', group: 1, en: 'Establish and Maintain a Security Awareness Program', ar: 'وضع برنامج للتوعية الأمنية والمحافظة عليه' },
       { id: '14.2', group: 1, en: 'Train Workforce Members to Recognize Social Engineering Attacks', ar: 'تدريب العاملين على التعرف على هجمات الهندسة الاجتماعية' },
@@ -326,7 +326,7 @@ const controls = [
     ],
     tools: [
       { name: 'Gophish', url: 'https://getgophish.com/', en: 'Phishing simulation', ar: 'محاكاة التصيد' },
-      { name: 'King Phisher', url: 'https://github.com/securestate/king-phisher', en: 'Phishing simulation, no longer developed', ar: 'محاكاة التصيد، وقد توقف تطويره' },
+      { name: 'King Phisher', url: 'https://github.com/rsmusllp/king-phisher', en: 'Phishing simulation, no longer developed', ar: 'محاكاة التصيد، وقد توقف تطويره' },
       { name: 'OWASP Security Shepherd', url: 'https://github.com/OWASP/SecurityShepherd', en: 'Training in web and mobile application security', ar: 'تدريب على أمن تطبيقات الويب والهاتف' }
     ],
     tips: [
@@ -338,8 +338,8 @@ const controls = [
   },
   {
     id: 15, total: 7, from: 1,
-    en: { title: 'Service Provider Management', text: 'Develop a process to evaluate service providers who hold sensitive data, or are responsible for an enterprise\'s critical IT platforms or processes.' },
-    ar: { title: 'إدارة مقدمي الخدمات', text: 'تضع المؤسسة إجراء لتقييم مقدمي الخدمات الذين يحتفظون ببيانات حساسة أو يشغلون منصات تقنية حيوية لها.' },
+    en: { title: 'Service Provider Management', text: 'Develop a process to evaluate service providers who hold sensitive data, or are responsible for an enterprise\'s critical IT platforms or processes, to ensure these providers are protecting those platforms and data appropriately.' },
+    ar: { title: 'إدارة مقدمي الخدمات', text: 'تضع المؤسسة إجراء لتقييم مقدمي الخدمات الذين يحتفظون ببيانات حساسة أو يشغلون منصات وعمليات حيوية لها، لتتأكد من أنهم يحمونها كما يجب.' },
     safeguards: [
       { id: '15.1', group: 1, en: 'Establish and Maintain an Inventory of Service Providers', ar: 'إعداد جرد لمقدمي الخدمات وتحديثه' },
       { id: '15.2', group: 2, en: 'Establish and Maintain a Service Provider Management Policy', ar: 'وضع سياسة لإدارة مقدمي الخدمات وتحديثها' },
@@ -349,7 +349,7 @@ const controls = [
     ],
     tools: [
       { name: 'VSAQ', url: 'https://github.com/google/vsaq', en: 'Security questionnaires for suppliers, archived by Google', ar: 'استبانات أمنية للموردين، وقد أوقفتها Google' },
-      { name: 'eramba', url: 'https://www.eramba.org/', en: 'Governance and risk, including supplier risk', ar: 'الحوكمة والمخاطر، ومنها مخاطر الموردين' }
+      { name: 'eramba', url: 'https://www.eramba.org/', en: 'Governance and risk, with questionnaires for suppliers, free in part and not open source', ar: 'الحوكمة والمخاطر، وفيه استبانات للموردين، ونسخته المجانية محدودة ورخصتها مقيدة' }
     ],
     tips: [
       { en: 'Keep a complete inventory of suppliers', ar: 'احتفظ بجرد كامل للموردين' },
@@ -360,8 +360,8 @@ const controls = [
   },
   {
     id: 16, total: 14, from: 2,
-    en: { title: 'Application Software Security', text: 'Manage the security life cycle of in-house developed, hosted, or acquired software to prevent, detect, and remediate security weaknesses.' },
-    ar: { title: 'أمن برمجيات التطبيقات', text: 'تدير المؤسسة أمن البرمجيات في كل مراحلها، ما طورته وما تستضيفه وما اشترته، فتمنع مواطن الضعف وتكشفها وتعالجها.' },
+    en: { title: 'Application Software Security', text: 'Manage the security life cycle of in-house developed, hosted, or acquired software to prevent, detect, and remediate security weaknesses before they can impact the enterprise.' },
+    ar: { title: 'أمن برمجيات التطبيقات', text: 'تدير المؤسسة أمن البرمجيات في كل مراحلها، ما طورته وما تستضيفه وما اشترته، فتمنع مواطن الضعف وتكشفها وتعالجها قبل أن تضر بها.' },
     safeguards: [
       { id: '16.1', group: 2, en: 'Establish and Maintain a Secure Application Development Process', ar: 'وضع إجراء للتطوير الآمن للتطبيقات وتحديثه' },
       { id: '16.2', group: 2, en: 'Establish and Maintain a Process to Accept and Address Software Vulnerabilities', ar: 'وضع إجراء لاستقبال بلاغات الثغرات البرمجية ومعالجتها' },
@@ -370,9 +370,9 @@ const controls = [
       { id: '16.5', group: 2, en: 'Use Up-to-Date and Trusted Third-Party Software Components', ar: 'استخدام مكونات خارجية محدثة وموثوقة' }
     ],
     tools: [
-      { name: 'SonarQube', url: 'https://www.sonarqube.org/', en: 'Code quality and security analysis', ar: 'تحليل جودة الشيفرة وأمنها' },
+      { name: 'SonarQube', url: 'https://www.sonarsource.com/open-source-editions/', en: 'Code quality and security analysis, with analyzers under a restricted licence', ar: 'تحليل جودة الشيفرة وأمنها، وأدوات التحليل فيه برخصة مقيدة' },
       { name: 'ZAP', url: 'https://www.zaproxy.org/', en: 'Web application scanner', ar: 'فحص تطبيقات الويب' },
-      { name: 'Dependency-Check', url: 'https://owasp.org/www-project-dependency-check/', en: 'Known vulnerabilities in the libraries you use', ar: 'الثغرات المعروفة في المكتبات المستخدمة' },
+      { name: 'Dependency-Check', url: 'https://owasp.org/projects/dependency-check', en: 'Known vulnerabilities in the libraries you use', ar: 'الثغرات المعروفة في المكتبات المستخدمة' },
       { name: 'Bandit', url: 'https://github.com/PyCQA/bandit', en: 'Security checks for Python code', ar: 'فحص أمن شيفرة بايثون' }
     ],
     tips: [
@@ -384,8 +384,8 @@ const controls = [
   },
   {
     id: 17, total: 9, from: 1,
-    en: { title: 'Incident Response Management', text: 'Establish a program to develop and maintain an incident response capability to prepare, detect, and quickly respond to an attack.' },
-    ar: { title: 'إدارة الاستجابة للحوادث', text: 'تنشئ المؤسسة برنامجا للاستجابة للحوادث، تستعد به للهجوم وتكشفه وتستجيب له بسرعة.' },
+    en: { title: 'Incident Response Management', text: 'Establish a program to develop and maintain an incident response capability (e.g., policies, plans, procedures, defined roles, training, and communications) to prepare, detect, and quickly respond to an attack.' },
+    ar: { title: 'إدارة الاستجابة للحوادث', text: 'تنشئ المؤسسة برنامجا للاستجابة للحوادث بسياساته وخططه وإجراءاته وأدواره وتدريبه واتصالاته، تستعد به للهجوم وتكشفه وتستجيب له بسرعة.' },
     safeguards: [
       { id: '17.1', group: 1, en: 'Designate Personnel to Manage Incident Handling', ar: 'تكليف من يدير التعامل مع الحوادث' },
       { id: '17.2', group: 1, en: 'Establish and Maintain Contact Information for Reporting Security Incidents', ar: 'إعداد بيانات الاتصال اللازمة للإبلاغ عن الحوادث وتحديثها' },
@@ -394,7 +394,7 @@ const controls = [
       { id: '17.5', group: 2, en: 'Assign Key Roles and Responsibilities', ar: 'تحديد الأدوار والمسؤوليات الرئيسية' }
     ],
     tools: [
-      { name: 'TheHive', url: 'https://thehive-project.org/', en: 'Incident case management, commercial since version 5', ar: 'إدارة قضايا الحوادث، وهو تجاري منذ إصداره الخامس' },
+      { name: 'TheHive', url: 'https://strangebee.com/thehive/', en: 'Incident case management, commercial since version 5', ar: 'إدارة قضايا الحوادث، وهو تجاري منذ إصداره الخامس' },
       { name: 'MISP', url: 'https://www.misp-project.org/', en: 'Sharing of threat intelligence', ar: 'تبادل استخبارات التهديدات' },
       { name: 'Cortex', url: 'https://github.com/TheHive-Project/Cortex', en: 'Analyzes addresses, files and other observables', ar: 'تحليل العناوين والملفات وغيرها من المؤشرات' },
       { name: 'FIR', url: 'https://github.com/certsocietegenerale/FIR', en: 'Incident tracking', ar: 'متابعة الحوادث' }
@@ -408,8 +408,8 @@ const controls = [
   },
   {
     id: 18, total: 5, from: 2,
-    en: { title: 'Penetration Testing', text: 'Test the effectiveness and resiliency of enterprise assets through identifying and exploiting weaknesses in controls, and detecting them through network and security monitoring.' },
-    ar: { title: 'اختبار الاختراق', text: 'تختبر المؤسسة صمود أصولها، فتبحث عن مواطن الضعف في ضوابطها وتستغلها، وترى هل تكشفها المراقبة.' },
+    en: { title: 'Penetration Testing', text: 'Test the effectiveness and resiliency of enterprise assets through identifying and exploiting weaknesses in controls (people, processes, and technology), and simulating the objectives and actions of an attacker.' },
+    ar: { title: 'اختبار الاختراق', text: 'تختبر المؤسسة صمود أصولها، فتبحث عن مواطن الضعف في ضوابطها من ناس وإجراءات وتقنية وتستغلها، وتحاكي أهداف المهاجم وأفعاله.' },
     safeguards: [
       { id: '18.1', group: 2, en: 'Establish and Maintain a Penetration Testing Program', ar: 'وضع برنامج لاختبار الاختراق والمحافظة عليه' },
       { id: '18.2', group: 2, en: 'Perform Periodic External Penetration Tests', ar: 'إجراء اختبارات اختراق خارجية دورية' },
