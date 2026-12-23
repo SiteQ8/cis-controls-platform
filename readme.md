@@ -1,19 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="CIS Controls Platform">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> CIS Controls Platform
 
-# CIS Controls Platform
+<!-- film -->
+![Ten seconds of the platform: a word in the search leaves three controls, and the seventh opens on its tools with a note beside each](docs/about/flow.gif)
+
+What each CIS Control asks for, and the free tools to start with.
+
+**[Open it](https://siteq8.github.io/cis-controls-platform/)** | [How it works](https://siteq8.github.io/cis-controls-platform/about/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 A reference for the 18 CIS Controls of version 8.1, in English and Arabic. For each control it says what is asked, lists the first five safeguards, sets free tools beside them and gives four pieces of advice.
-
-Read it at https://siteq8.github.io/cis-controls-platform/
-
-![The first control, with its safeguards and the group that asks for each](docs/about/shot-en.webp)
 
 ## What it holds
 
@@ -47,41 +42,33 @@ Everything on the page comes from [docs/controls.js](docs/controls.js): one entr
 - A tool is listed because it is a reasonable first try, not because it was assessed. Read its license and test it before you rely on it.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-CIS Controls Platform is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+Chapter 4 of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), sends an organization that needs to know what to do first to the CIS Controls. This platform carries on from there.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a tool is abandoned or turns commercial the page changes, and so does every exercise in the book that needs it. It adds:
-
-- Practical advice on putting the 18 controls in place (chapter 5, Principles of Security Engineering and Risk)
-- Tools for logs, intrusion detection and network monitoring (chapter 19, Security Operations, Threat Intelligence and Incident Response)
-- Free tools for a learner’s own laboratory, arranged by control (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/cis-controls-platform/about/) shows where each of these lands in the book.
+CIS Controls Platform is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+![عشر ثوان من المنصة: كلمة في البحث تبقي خمسة ضوابط، ثم ينفتح السابع على أدواته وملاحظة أمام كل أداة](docs/about/flow-ar.gif)
 
-مرجع بالعربية والإنجليزية يشرح ما يطلبه كل ضابط من ضوابط CIS، ويضع أمامه أدوات مجانية تبدأ بها ونصائح للتطبيق.
+ما يطلبه كل ضابط من ضوابط CIS، والأدوات المجانية التي تبدأ بها.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+**[افتحها](https://siteq8.github.io/cis-controls-platform/)** | [شرحها](https://siteq8.github.io/cis-controls-platform/about/ar/)
+<!-- /film-ar -->
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-إذا توقف تطوير أداة أو صارت تجارية تغيرت الصفحة، وتغير معها كل تمرين في الكتاب يحتاج إلى تلك الأداة.
+يشرح الفصل التاسع عشر من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) كيف يبني الطالب مختبرا في بيته بحاسوب واحد وبرمجيات مجانية، ومن هذه المنصة يختار ما يجربه فيه.
 
-- نصائح قصيرة لتطبيق كل ضابط من الضوابط الثمانية عشر (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- أدوات السجلات وكشف التسلل ومراقبة الشبكة (الفصل 14، مراقبة الأمن والعمليات الأمنية)
-- أدوات مجانية يبني بها المتعلم مختبره المنزلي، مرتبة بحسب الضوابط (الفصل 19، المسيرة المهنية في أمن المعلومات)
-
-في [صفحة عن الأداة](https://siteq8.github.io/cis-controls-platform/about/ar/) موضع كل إضافة من فصول الكتاب.
+&rlm;CIS Controls Platform من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
